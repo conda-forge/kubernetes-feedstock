@@ -3,7 +3,7 @@
 schema_version: 1
 
 context:
-  version: "1.37.4"
+  version: "1.38.0"
 
 recipe:
   name: kubernetes
@@ -13,10 +13,10 @@ source:
   - if: not win
     then:
       url: https://github.com/kubernetes/kubernetes/archive/v${{ version }}.tar.gz
-      sha256: d60674e847e545c45746bbb87cff08136254af81485319ba14093c94e73abeea
+      sha256: 830b964b2f7a2c940c4f04dca24e15f2b47de40190f76d6a5be0e09dc8f949ac
     else:
       url: https://dl.k8s.io/v${{ version }}/kubernetes-node-windows-amd64.tar.gz
-      sha256: 9b13103381104447e9c340c2b08659158588236747fabc975433102455b7072e
+      sha256: 9b86d8125a0977648c2076e46f88459ab7996a2e6602b9fa4cdc386d2cd5e23e
 
 build:
   number: 0
